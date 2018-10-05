@@ -1,0 +1,1 @@
+These are codes written in class for various classes.
